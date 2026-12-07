@@ -11,13 +11,9 @@ const AboutDetails = () => {
             About
           </h2>
           <p className="font-light  text-xl sm:text-4xl md:text-xl ">
-            I am a Full Stack Developer with a background in Electronic and
-            Telecommunications Engineering. I enjoy building new web
-            applications and have a good eye for design and problem-solving. I
-            aim to create high-quality web applications that work well for both users, 
-            businesses and much more just name it and i will create it for you.
-            Join me as I keep exploring new technologies to shape the future of
-            the web.
+            I am a Software Engineer with a Bachelor of Engineering in Electronics and Telecommunication from the University of Rwanda College of Science and Technology.
+
+            I build web applications from the backend to frontend. On the backend, I work with TypeScript, Golang, Node.js and NestJS. On the frontend, I use React, Next.js, Nuxt.js and JavaScript. I also set up CI/CD pipelines so apps can be tested and deployed smoothly.
           </p>
         </ItemLayout>
 
@@ -41,13 +37,13 @@ const AboutDetails = () => {
         <ItemLayout className={"col-span-full"}>
           <img
             className="w-full h-auto"
-            src={`https://skillicons.dev/icons?i=appwrite,bootstrap,cloudflare,css,docker,figma,firebase,git,github,graphql,html,ipfs,js,linux,mongodb,mysql,netlify,nextjs,nodejs,npm,postgres,react,redux,sass,tailwind,threejs,vercel,vite,vscode,yarn`}
+            src={`https://skillicons.dev/icons?i=go,js,ts,html,css,react,redux,vue,nuxtjs,nextjs,sass,tailwind,threejs,nodejs,express,nestjs,graphql,postgres,mysql,mongodb,redis,firebase,supabase,prisma,git,github,npm,yarn,pnpm,bun,vite,webpack,jest,vitest,postman,vscode,docker,linux,cloudflare,vercel,netlify,ipfs,githubactions,nginx,bash`}
             alt="SaddockAime"
             loading="lazy"
           />
         </ItemLayout>
 
-        <ItemLayout
+        {/* <ItemLayout
           className={"col-span-full sm:col-span-6 md:col-span-4 !p-0"}
         >
           <img
@@ -56,16 +52,16 @@ const AboutDetails = () => {
             alt="SaddockAime"
             loading="lazy"
           />
-        </ItemLayout>
+        </ItemLayout> */}
 
-        <ItemLayout className={"col-span-full md:col-span-8 !p-0"}>
+        {/* <ItemLayout className={"col-span-full md:col-span-8 !p-0"}>
           <img
             className="w-full h-auto"
             src={`${process.env.NEXT_PUBLIC_GITHUB_STATS_URL}/api?username=saddockAime&theme=transparent&hide_border=true&title_color=ffb703&text_color=FFFFFF&icon_color=FEFE5B&text_bold=false`}
             alt="SaddockAime"
             loading="lazy"
           />
-        </ItemLayout>
+        </ItemLayout> */}
 
         {/* <ItemLayout className={"col-span-full md:col-span-6 !p-0"}>
           <img
