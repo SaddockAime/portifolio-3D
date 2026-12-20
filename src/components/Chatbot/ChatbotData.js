@@ -2,7 +2,7 @@ export const chatbotKnowledgeBase = {
   "saddock": {
     keywords: ["saddock", "about", "who", "developer", "portfolio", "kabandana"],
     responses: [
-      "Saddock Kabandana is a full-stack developer with strong expertise in backend technologies like Node.js and NestJS with TypeScript, and frontend frameworks including Next.js and Vue.js. He also specializes in Three.js for 3D web development.",
+      "Saddock Kabandana is a Kigali-based Software Engineer with a BSc in Electronics and Telecommunication Engineering from the University of Rwanda. He builds web apps from backend to frontend with TypeScript, Node.js, NestJS, Go, React and Next.js, currently works as a Software Engineer at Quarks Group and RukaPay, and went through the Andela Technical Leadership Program in 2024.",
       "Saddock is passionate about creating innovative web solutions with a focus on scalable backend systems using Node.js and NestJS, paired with modern frontend frameworks like Next.js and Vue. He's built various projects including e-commerce platforms, educational websites, and travel applications.",
       "You can find more about Saddock on his GitHub, LinkedIn, and Twitter profiles. He's always open to new opportunities and collaborations!",
       "Saddock is a Rwandan developer who loves creating beautiful and functional web applications. He has a strong background in both backend development (Node.js, NestJS with TypeScript) and frontend technologies (Next.js, Vue.js)."
@@ -75,8 +75,8 @@ export const chatbotKnowledgeBase = {
   "projects": {
     keywords: ["projects", "work", "portfolio", "applications", "e-commerce", "education", "travel"],
     responses: [
-      "Saddock has worked on various projects including e-commerce platforms, educational websites, travel applications, and agricultural platforms. You can see these projects in the Projects section.",
-      "Some notable projects include the E-commerce Ninjas platform, Pulse education rating system, Hope to Hope travel website, and Agriconnect Rwanda farming platform.",
+      "Saddock has worked on a cloud platform, marketplaces, event and organisation websites, travel and e-commerce sites, and an Ed-tech ratings platform. You can see these projects in the Projects section.",
+      "Some projects include Andasy (a cloud PaaS), CEJP Rwanda, UZABULK (B2B marketplace), Uza Mobility (EV marketplace), the SIGNIS World Congress Kigali 2026 site, Hope To Hope, E-commerce Ninjas and Pulse (an Ed-tech ratings platform).",
       "All projects are built with modern technologies and follow best practices for performance, accessibility, and user experience.",
       "The projects showcase different aspects of web development including e-commerce functionality, educational platforms, travel booking systems, and agricultural technology solutions."
     ]
@@ -148,13 +148,12 @@ export const chatbotKnowledgeBase = {
 
 export const quickQuestions = [
   "Tell me about Saddock",
-  "What are his backend skills?",
-  "Show me the projects",
-  "What is NestJS?",
+  "What is his experience?",
+  "Show me his projects",
   "What technologies does he use?",
-  "Tell me about Next.js and Vue",
-  "What is Node.js?",
-  "How to contact?"
+  "What did he study?",
+  "Is he open to work?",
+  "How can I contact him?"
 ];
 
 export const greetings = [

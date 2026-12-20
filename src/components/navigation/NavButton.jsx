@@ -63,7 +63,7 @@ const NavButton = ({
       {({ size }) => {
         return size && size >= 480 ? (
           <div
-            className="absolute cursor-pointer z-50"
+            className="absolute cursor-pointer z-50 pointer-events-auto"
             style={{ transform: `translate(${x}, ${y})` }}
           >
             <NavLink
@@ -90,7 +90,7 @@ const NavButton = ({
             </NavLink>
           </div>
         ) : (
-          <div className="w-fit cursor-pointer z-50">
+          <div className="w-fit cursor-pointer z-50 pointer-events-auto">
             <NavLink
               variants={item}
               href={link}

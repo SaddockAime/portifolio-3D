@@ -19,7 +19,7 @@ export default function Home() {
     <div className="w-full h-screen">
       {/* navigation and 3d model */}
       <Navigation />
-      <RenderModel>
+      <RenderModel rotateSurface="window">
         {/* <Wizard /> */}
         <Man />
         {/* <CoinModel /> */}

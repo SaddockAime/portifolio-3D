@@ -11,8 +11,9 @@ const Staff = React.memo(function Staff(props) {
   const { nodes, materials } = useGLTF("/models/staff-transformed.glb");
   const modelRef = useRef();
 
-  useFrame(() => {
-    modelRef.current.rotation.y += 0.007;
+  useFrame((_, delta) => {
+    // 0.42 rad/s = old 0.007/frame at 60Hz
+    modelRef.current.rotation.y += delta * 0.42;
   });
 
   return (

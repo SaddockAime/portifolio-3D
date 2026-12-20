@@ -38,7 +38,6 @@ const Chatbot = () => {
 
   const getBotResponse = async (userMessage, conversationHistory) => {
     try {
-      console.log("Sending message to API route...");
 
       const response = await fetch('/api/chat', {
         method: 'POST',
@@ -51,21 +50,19 @@ const Chatbot = () => {
         }),
       });
 
-      console.log("Response status:", response.status);
 
       if (!response.ok) {
         const errorData = await response.json();
         console.error("API error:", errorData);
         
         if (response.status === 500) {
-          return `❌ Server error: ${errorData.error || 'Unknown error'}`;
+          return errorData.reply || `❌ Server error: ${errorData.error || 'Unknown error'}`;
         }
         
-        return `❌ Error: ${errorData.error || 'Failed to get response'}`;
+        return errorData.reply || `❌ Error: ${errorData.error || 'Failed to get response'}`;
       }
 
       const data = await response.json();
-      console.log("API response received:", data);
 
       return data.reply || "I'm having trouble generating a response right now.";
 
@@ -159,7 +156,7 @@ const Chatbot = () => {
             initial={{ opacity: 0, scale: 0.8, y: 20 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
             exit={{ opacity: 0, scale: 0.8, y: 20 }}
-            className="fixed bottom-24 right-6 z-40 w-80 h-96 bg-background/95 backdrop-blur-md border border-accent/30 rounded-lg shadow-2xl flex flex-col"
+            data-no-rotate className="fixed bottom-24 right-6 z-40 w-80 h-96 bg-background/95 backdrop-blur-md border border-accent/30 rounded-lg shadow-2xl flex flex-col"
           >
             {/* Chat Header */}
             <div className="flex items-center justify-between p-4 border-b border-accent/20">
@@ -199,7 +196,7 @@ const Chatbot = () => {
                         <User size={16} className="text-background mt-0.5 flex-shrink-0" />
                       )}
                       <div className="flex-1">
-                        <p className="text-sm">{message.content}</p>
+                        <p className="text-sm whitespace-pre-wrap break-words">{message.content}</p>
                         <p className="text-xs opacity-70 mt-1">
                           {message.timestamp.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })}
                         </p>

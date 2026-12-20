@@ -12,8 +12,9 @@ const HatModel = React.memo(function HatModel(props) {
 
   const modelRef = useRef();
 
-  useFrame(() => {
-    modelRef.current.rotation.y += 0.007;
+  useFrame((_, delta) => {
+    // 0.42 rad/s = old 0.007/frame at 60Hz
+    modelRef.current.rotation.y += delta * 0.42;
   });
   return (
     <group
